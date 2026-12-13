@@ -8,8 +8,10 @@ Built from the ECE lab template: sessions are `experiments/expN-name.md`, groupe
 with `part: "Day 1"` front matter; the site's wording ("Sessions", "Overview") is set in
 `.vitepress/lab.mts`, `.vitepress/config.mts` and `.vitepress/theme/index.ts`.
 
-Three boards are supported: Waveshare ESP32-C6-DEV-KIT-N8 / N16, Espressif ESP32-C6-DevKitC-1 (same
-pinout) and the 30-pin ESP32 DevKit V1. `python3 scripts/draw-pinout.py` draws each one's pinout
+The content comes from Ka3kesh's ESP32 Student Handbook: its test sketches and robot code are in
+`snippets/handbook/` (unchanged), its wiring diagrams, dashboard screenshot and 3D-part renders in
+`public/images/handbook/`. The kit's board is the Espressif ESP32-S3-DevKitC-1; the ESP32 DevKit V1,
+Waveshare ESP32-C6-DEV-KIT-N8 / N16 and Espressif ESP32-C6-DevKitC-1 are kept as other boards. `python3 scripts/draw-pinout.py` draws each one's pinout
 (`public/images/pinout/<board>-top.svg` and `-bottom.svg`); its docstring lists the sources.
 
 ## Write locally

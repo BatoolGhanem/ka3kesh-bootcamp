@@ -1,0 +1,77 @@
+---
+title: "Tuning the PID with the Dashboard"
+short: "PID Tuning"
+part: "Day 2"
+description: "Connect the PID Lab dashboard over USB, watch each part of the PID on live graphs, and tune the gains until the robot balances in place."
+---
+
+# Tuning the PID with the Dashboard
+
+The robot code takes its gains over USB, so you can change them while the robot balances and watch what each one does. The dashboard is a web page that draws the tilt and the P, I and D parts live.
+
+## Objectives
+
+- Connect the dashboard and drive the robot from it.
+- See what too little and too much of each gain looks like.
+- Tune the gains until the robot balances and stays in place.
+
+## Background
+
+The dashboard is one file, `pid_dashboard.html`, from the Ka3kesh mentors. It talks to the board with **Web Serial**, so it runs in **Chrome or Edge**. Only one program can use the port at a time: close the Arduino Serial Monitor first.
+
+[![The PID Lab dashboard: the gain sliders on the left, the tilt angle and the motor power of each PID part on the right](/images/handbook/dashboard.webp)](/images/handbook/dashboard.webp){target="_blank"}
+
+The screenshot shows sample data, not a real run.
+
+| Panel | What it shows |
+| --- | --- |
+| Top bar | **START / STOP motors**, **Set upright = 0**, and the tilt, the error, the motor power and the drift from the start spot |
+| **Gains** | P, I and D sliders, and the **setpoint trim**: nudge it if the robot drifts |
+| **Stay in place** | Kv (stops it rolling), Kx (brings it back to its spot) and a drive speed |
+| **Tilt angle** graph | The tilt and the target |
+| **What each part is doing** graph | The motor power from P, I and D, and their total |
+| **Experiments** | One button for each of the six experiments below |
+
+## Activity
+
+### Step 1: Connect
+
+1. Upload the [robot code](./exp5-pid#step-2-upload-the-robot-code) and close the Serial Monitor.
+2. Open `pid_dashboard.html` in Chrome or Edge, click **Connect**, and pick the board's port.
+3. Hold the robot balanced, press **Set upright = 0**, then **START motors**. Space bar = emergency stop.
+
+### Step 2: The six experiments
+
+Run each one, and watch the robot and the graphs.
+
+| # | Kp | Ki | Kd | What you should see |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 0 | 0 | Nothing: it just falls |
+| 2 | 20 | 0 | 0 | Only P: it wobbles back and forth |
+| 3 | 70 | 0 | 0 | Too much P: it shakes hard |
+| 4 | 20 | 0 | 0.6 | P + D: calm and steady |
+| 5 | 20 | 40 | 0.6 | P + I + D: holds its position better |
+| 6 | 20 | 0 | 2.5 | Too much D: it buzzes and jitters |
+
+### Step 3: Tune your robot
+
+Every robot is a little different. Start from experiment 4 and use this guide.
+
+#### Tuning guide
+
+| What you see | Try |
+| --- | --- |
+| Falls slowly, too weak | Raise Kp |
+| Wobbles back and forth | Raise Kd |
+| Shakes fast, buzzes | Lower Kd, then Kp |
+| Balances, but leans and creeps one way | A small Ki, or nudge the setpoint trim |
+| Rolls away while balancing | Raise Kv |
+| Stops, but doesn't return to its spot | Raise Kx |
+| Rocks slowly back and forth | Lower Kx, then Kv |
+| Runs away faster with Kv on | `ENC_DIR` is wrong: flip it |
+
+Something else wrong? See [Troubleshooting](/setup/troubleshooting).
+
+## Task
+
+Write your final gains into the top of `balance_robot.ino` (`Kp`, `Ki`, `Kd`, `Kv`, `Kx`) and upload it again, so the robot starts with them. Then use **Drive speed** to make it roll forward slowly and stop on command.

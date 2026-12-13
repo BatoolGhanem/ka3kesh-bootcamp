@@ -7,6 +7,9 @@ Boards (key: source):
                 dimension drawing (waveshare.com/wiki/ESP32-C6-DEV-KIT-N8) and schematic. To scale.
   devkitc1      Espressif ESP32-C6-DevKitC-1 v1.2. Pins: its user guide's J1/J3 tables. Outline and
                 parts: Espressif's esp32-c6-devkitc-1-dimensions_v1.2.pdf. To scale.
+  devkits3      Espressif ESP32-S3-DevKitC-1 v1.1, the board in the bootcamp kit. Pins: its user guide's
+                J1/J3 tables. Outline and parts: Espressif's DXF_ESP32-S3-DevKitC-1_V1.1_20220429.pdf.
+                To scale. Tagged with the robot's wiring from the Ka3kesh handbook.
   devkitv1      DOIT ESP32 DEVKIT V1, 30 pins (ESP32-WROOM-32). There is no official drawing, and the
                 clones vary: pin order from mischianti.org's pinout; size from a measured board
                 (28.2 x 51.8 mm); row spacing (25.4 mm), pin and part positions measured off a photo
@@ -36,6 +39,7 @@ TAG = {  # tag kind -> (fill, stroke, text)
     'use':  ('#fff1db', '#f08c00', '#8a4f00'),
     'adc':  ('#fde9a8', '#d9a400', '#6b5100'),
     'warn': ('#fde2e1', '#c62828', '#8e1b1b'),
+    'bot':  ('#dbe7ff', ACCENT, '#16307f'),
 }
 
 def pin(name, cat, *tags):
@@ -64,6 +68,21 @@ C6_NOTES = [
     'Any free GPIO can be a PWM output (LEDC), I2C, SPI or UART pin: the GPIO matrix routes them.',
     'Strapping pins (GPIO4, 5, 8, 9, 15) are read at reset: keep parts that pull them high or low off them.',
 ]
+
+# --- ESP32-S3 on the DevKitC-1, pin 1 first, as in Espressif's tables; 'bot' tags = the robot's wiring
+def r(n, use, *tags):
+    return g(n, ('bot', use), *tags)
+S3_STRAP = ('warn', 'strapping')
+PSRAM = ('warn', 'PSRAM on R8 boards')
+S3_J1 = [pin('3V3', 'pwr', ('bot', 'MPU, encoders, EEP')), pin('3V3', 'pwr'), pin('RST', 'dbg', ('use', 'EN: low = reset')),
+         r(4, 'DRV8833 AIN1'), r(5, 'DRV8833 AIN2'), r(6, 'DRV8833 BIN1'), r(7, 'DRV8833 BIN2'),
+         r(15, 'left encoder A'), r(16, 'left encoder B'), r(17, 'right encoder A'), r(18, 'right encoder B'),
+         r(8, 'MPU6050 SDA'), g(3, S3_STRAP), g(46, S3_STRAP), r(9, 'MPU6050 SCL'),
+         g(10), g(11), g(12), g(13), g(14), pin('5V', 'pwr'), pin('GND', 'gnd', ('bot', 'common ground'))]
+S3_J3 = [GND, b(43, ('use', 'TX (Serial)')), b(44, ('use', 'RX (Serial)')), g(1), g(2), g(42), g(41), g(40), g(39),
+         b(38, ('use', 'RGB LED (v1.1)')), g(37, PSRAM), g(36, PSRAM), g(35, PSRAM),
+         b(0, ('use', 'BOOT button'), S3_STRAP), g(45, S3_STRAP), b(48, ('use', 'RGB LED (v1.0)')), g(47), g(21),
+         b(20, ('use', 'USB D+')), b(19, ('use', 'USB D-')), GND, GND]
 
 # --- Classic ESP32 on the DOIT DevKit V1, top to bottom with the antenna up
 INPUT_ONLY = ('warn', 'input only')
@@ -187,6 +206,17 @@ def parts_devkitc1(mirror):
     button(7.7, 39.1, 'RESET', 'above')
     button(17.8, 39.1, 'BOOT · GPIO9', 'above')
 
+def parts_devkits3(mirror):
+    usb(1.9, 10.1, 56.4, 63.6, mirror, 'UART port')
+    usb(15.3, 23.5, 56.4, 63.6, mirror, 'USB port')
+    if mirror:
+        antenna_below(6.35)
+        return
+    module(0, overhang=6.35)
+    rgb_led(7.3, 33.5, 'RGB · GPIO38 or 48')
+    button(7.5, 48.8, 'BOOT · GPIO0', 'above')
+    button(17.8, 48.8, 'RESET', 'above')
+
 def parts_devkitv1(mirror):
     holes(2.4, r_mm=1.4, mirror=mirror)
     usb(B['w'] / 2 - 4.0, B['w'] / 2 + 4.0, B['h'] - 4.5, B['h'] + 0.8, mirror, 'micro-USB')
@@ -199,6 +229,17 @@ def parts_devkitv1(mirror):
     button(B['w'] - 5.6, 48.6, 'BOOT · GPIO0', 'above')
 
 BOARDS = {
+    'devkits3': dict(
+        title='ESP32-S3-DevKitC-1', maker='Espressif', chip='ESP32-S3', module='WROOM-1',
+        w=25.40, h=62.74, pin_x=(1.27, 24.13), pin_y0=62.74 - 8.00 - 21 * 2.54, rows=22,
+        left=S3_J1, right=S3_J3, names=('J1', 'J3'), parts=parts_devkits3, top_pad=6.35,
+        notes=[
+            'Every GPIO is 3.3 V only: never connect a 5 V signal (encoder, sensor, driver output) straight to a pin.',
+            'Blue tags are the robot\'s wiring. The battery feeds only the DRV8833 (VM); the board runs from the UART port.',
+            'Strapping pins (GPIO0, 3, 45, 46) are read at reset. GPIO19/20 are the USB port, GPIO43/44 the UART port.',
+            'GPIO35, 36 and 37 belong to the PSRAM on N8R8 and N16R8 boards. The RGB LED is GPIO48 on v1.0, GPIO38 on v1.1.',
+        ],
+        source='Source: Espressif ESP32-S3-DevKitC-1 v1.1 user guide (header tables) and dimension drawing. To scale. Robot wiring: Ka3kesh handbook.'),
     'waveshare-c6': dict(
         title='ESP32-C6-DEV-KIT-N8 / N16', maker='Waveshare', chip='ESP32-C6', module='WROOM-1',
         w=25.36, h=55.00, pin_x=(1.25, 24.11), pin_y0=55.00 - 12.00 - 15 * 2.54, rows=16,
@@ -281,7 +322,7 @@ def draw(view):
     add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">')
     add(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
     text(60, 62, B['title'], 34, '#1f2328', anchor='start', weight='800')
-    hdr = f"Headers {B['names'][0]} and {B['names'][1]}" if B['names'][0] else 'Both 15-pin headers'
+    hdr = f"Headers {B['names'][0]} and {B['names'][1]}" if B['names'][0] else f"Both {B['rows']}-pin headers"
     text(60, 98, f"{B['maker']} · {hdr}, {VIEWS[view]}", 16, '#4b5158', anchor='start')
     text(W - 60, 62, 'KA3KESH', 22, ACCENT, anchor='end', weight='800')
     text(W - 60, 92, 'ka3kesh.birzeit.me/setup/pinout', 13, '#4b5158', anchor='end')
@@ -297,6 +338,8 @@ def draw(view):
         text(x + 62, y, lbl, 15, '#1f2328', anchor='start')
     tagitems = [('use', 'BOOT button', 'What the board wires to it'), ('adc', 'ADC1_CH0', 'Analog input'),
                 ('warn', 'strapping', 'Take care: read at reset, or input only')]
+    if any(k == 'bot' for p in B['left'] + B['right'] for k, _ in p[2]):
+        tagitems[1] = ('bot', 'DRV8833 AIN1', 'Robot wiring (handbook)')
     for i, (kind, sample, lbl) in enumerate(tagitems):
         x, y = 820, legend_y + i * 38
         fill, stroke, fg = TAG[kind]
