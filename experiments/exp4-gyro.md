@@ -7,7 +7,7 @@ description: "Wire the MPU6050 over I2C, check that it's mounted the right way, 
 
 # Measuring the Tilt with the MPU6050
 
-The MPU6050 is a gyroscope and an accelerometer on one small board. It tells the ESP32 how far the robot leans and how fast it's tipping, and it spots a fall the instant it starts, before the robot tips over.
+The MPU6050 is a gyroscope and an accelerometer on one small board. It tells the ESP32 how far the robot leans and how fast it's tipping, so the controller can react to changes in tilt.
 
 ## Objectives
 
@@ -50,7 +50,7 @@ angle = 0.98 * (angle + rate * dt) + 0.02 * accAngle;
 | SDA | GPIO21 |
 | SCL | GPIO22 |
 
-Mount the MPU **flat**, with the **X arrow** on its board pointing left–right, along the wheel axle. Disconnect the motor battery for this test; power the ESP32 through USB. Keep the sensor fixed firmly to the robot and share GND.
+Mount the MPU **flat**, with Z pointing up when upright, with the **X arrow** on its board pointing left–right, along the wheel axle. Disconnect the motor battery for this test; power the ESP32 through USB. Keep the sensor fixed firmly to the robot and share GND.
 
 ### Step 2: Run the gyro test
 
@@ -77,7 +77,7 @@ MPU found, gravity about **1.00 g**, and the accelerometer and gyro agree in sig
 - **The angle goes negative tilting forward:** that's fine, just remember it: set `ANGLE_DIR = -1` in the next sketches.
 :::
 
-Write down your `ANGLE_DIR` (1 or −1). Day 2's balancing firmware will need the same sign convention; its hardware compatibility must be reviewed separately.
+Write down your `ANGLE_DIR` (1 or −1). Day 2's balancing firmware will need the same sign convention; use this value in both Day 2 sketches.
 
 ## Task
 
