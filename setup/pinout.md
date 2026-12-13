@@ -26,11 +26,11 @@ The classic ESP32 on DOIT's DevKit V1 and its many clones. Two 15-pin rows with 
 
 | Part | Pins | Note |
 | --- | --- | --- |
-| Blue LED | GPIO2 | A plain LED: `digitalWrite(2, HIGH)` turns it on. |
+| Optional onboard LED | Often GPIO2 | Presence and polarity vary by board. |
 | BOOT button | GPIO0 | Not on the headers. Hold it during an upload if the IDE is stuck on *Connecting...*. |
 | USB-serial bridge | GPIO1 (TX0), GPIO3 (RX0) | CP2102 or CH340, depending on the clone. `Serial` goes here. |
 | EN button | EN | Not a GPIO. Low resets the chip. |
-| VIN | | 5 V in (from USB, or a 5 V supply). |
+| VIN | | Board-specific 5 V rail; avoid feeding it from an external supply while USB is connected unless the board supports it. |
 
 ::: warning Pins to avoid on the DevKit V1
 - **Strapping pins GPIO0, 2, 5, 12, 15** are read at reset. GPIO12 is the worst: high at power-up and the board won't boot. Use these last.
