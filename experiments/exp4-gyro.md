@@ -63,7 +63,7 @@ Select ESP32 Dev Module (WROOM-32), upload the sketch, and open the Serial Monit
 5. Compare the accelerometer angle change with the integrated gyro angle. Record the recommended ANGLE_DIR.
 6. Watch the live corrected accelerometer angle (degrees) and bias-corrected gyro rate (degrees per second).
 
-The test displays the accelerometer angle and gyro rate separately; the complementary filter above is for the later balancing firmware, not this test.
+The test displays the accelerometer angle and gyro rate separately; the complementary filter above is for the later balancing firmware, not this test. The live angle is sign-corrected, not automatically zeroed to the upright reference.
 
 <<< @/snippets/handbook/MPU6050_Test.ino{cpp}
 
