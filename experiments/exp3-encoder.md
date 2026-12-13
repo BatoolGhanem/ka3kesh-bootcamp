@@ -29,6 +29,8 @@ The code starts with `LEFT_SIGN = 1` and `RIGHT_SIGN = -1` to account for mirror
 
 ### Step 1: Wire the encoders
 
+[![Wiring of both encoders, L298N and ESP32 DevKit](/images/handbook/wiring-encoders-l298n.webp)](/images/handbook/wiring-encoders-l298n.webp){target="_blank"}
+
 Keep the motor connections from [the previous session](./exp2-motor-driver).
 
 | Part pin | Goes to |
