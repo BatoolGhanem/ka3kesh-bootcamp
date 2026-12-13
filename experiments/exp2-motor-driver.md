@@ -35,6 +35,14 @@ The L298N contains two H-bridges. Each motor has two direction inputs and one en
 
 The same logic applies to ENB, IN3 and IN4. The actual forward direction depends on wiring and mounting.
 
+### Jumpers
+
+| Jumper | Configuration |
+| --- | --- |
+| ENA | Remove for PWM |
+| ENB | Remove for PWM |
+| 5V-EN | Depends on module logic supply configuration |
+
 ### PWM speed control
 
 The sketches use Arduino ESP32 Core 3.x and `ledcAttach(pin, 20000, 8)`: 20 kHz PWM with 8-bit resolution.
@@ -124,4 +132,4 @@ Each motor responds to PWM and direction commands, and both wheels turn in the i
 
 Find the lowest PWM at which each motor starts turning. Compare the two motors and modify the movement sequence. The low PWM range where a motor does not move is its dead zone.
 
-These sketches are open-loop tests, not balancing code. The encoder and PID sessions and final robot firmware still need separate compatibility review for the new hardware.
+These sketches are open-loop tests, not balancing code. Continue with the encoder and gyro tests before attempting balancing.
