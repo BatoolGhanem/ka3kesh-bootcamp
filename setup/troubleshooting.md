@@ -18,7 +18,6 @@ Each session's test prints what to fix when it fails. This page collects the pro
 | **Motors don't move at all in the robot code** | Press **START motors** (or send `en 1`), hold it upright, and tilt it a little. |
 | **Dashboard won't connect** | Use Chrome or Edge, and close the Serial Monitor: only one program can use the port. |
 | **MPU not found** | Check SDA = GPIO21, SCL = GPIO22, VCC = 3V3. Address 0x69 means AD0 is high: connect AD0 to GND. |
-
 | **Motor always runs at full speed** | Remove ENA/ENB jumpers and verify PWM on GPIO25/14. |
 | **Encoder does not count** | Check VCC, common GND and A/B wiring against the pinout. |
 | **Robot drives away from the fall** | Stop and verify MOTOR_DIR and ANGLE_DIR using the direction test. |
