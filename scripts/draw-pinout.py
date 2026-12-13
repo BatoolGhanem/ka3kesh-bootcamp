@@ -1,10 +1,10 @@
-"""Draws the ESP32-C6-DevKitC-1's J1 and J3 headers as SVGs, top and bottom view.
+"""Draws the Waveshare ESP32-C6-DEV-KIT-N8 / N16's two headers as SVGs, top and bottom view.
 
-Pin data: Espressif's ESP32-C6-DevKitC-1 v1.2 user guide, "Header Block" tables J1 and J3
-(docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html).
-Board outline and part positions: Espressif's dimension drawing, esp32-c6-devkitc-1-dimensions_v1.2.pdf
-(25.40 x 51.80 mm, headers 22.86 mm apart, 2.54 mm pitch, last pin 12.125 mm from the USB end,
-module antenna 6.35 mm past the top edge). The style follows encs4110's scripts/draw-pinout.py.
+Pin data: Espressif's ESP32-C6-DevKitC-1 v1.2 header tables J1 and J3. Waveshare's board is
+"compatible with the pinout of the ESP32-C6-DevKitC-1", and its own pinout image
+(waveshare.com/wiki/ESP32-C6-DEV-KIT-N8) shows the same pins in the same order.
+Board outline and part positions: Waveshare's dimension drawing on that wiki page (55.00 x 25.36 mm,
+headers 22.86 mm apart, 2.54 mm pitch, last pin 12.00 mm from the USB end, holes 1.77 mm in).
 
 The board is drawn to scale with one header pitch per row, so each pin's label sits on its pin.
 Top view: antenna up, J1 on the left, J3 on the right, pin 1 at the antenna end.
@@ -82,14 +82,14 @@ J3 = [GND,
 FONT = "ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace"
 ROW = 40                 # one header pitch
 MM = ROW / 2.54          # sketch pixels per mm
-BOARD_W, BOARD_H = 25.40, 51.80
-PIN_X = (1.27, 24.13)    # J1, J3 column centres, mm from the left edge (top view)
-PIN_Y0 = BOARD_H - 12.125 - 15 * 2.54  # pin 1, mm from the top (antenna) edge
+BOARD_W, BOARD_H = 25.36, 55.00
+PIN_X = (1.25, 24.11)    # J1, J3 column centres (22.86 mm apart), mm from the left edge (top view)
+PIN_Y0 = BOARD_H - 12.00 - 15 * 2.54  # pin 1, mm from the top (antenna) edge
 NAME_W = 76
 CH = 7.3                 # approx char width at 11.5px mono
 W = 1600
 BX = (W - BOARD_W * MM) / 2   # board's left edge
-BY = 260                      # board's top edge
+BY = 180                      # board's top edge
 
 out = []
 
@@ -114,52 +114,51 @@ def at(xmm, ymm, mirror):
     return BX + x * MM, BY + ymm * MM
 
 def board(view):
+    """Waveshare's board from above (or below), black PCB as on the real one."""
     mirror = view == 'bottom'
-    dash = '8 6' if mirror else None
-    # Module: 18 mm wide, centred, antenna 6.35 mm past the top edge; WROOM-1 is 25.5 mm long
-    mx, my = at(BOARD_W / 2, -6.35, False)
-    if not mirror:
-        rect(mx - 9 * MM, my, 18 * MM, 25.5 * MM, '#c3c9cf', '#8d969e', r=4)
-        rect(mx - 9 * MM, my, 18 * MM, 7.5 * MM, '#e3e7ea', '#8d969e', r=4)
-        text(mx, my + 3.75 * MM, 'antenna: keep clear', 11, '#4b5158')
-    else:
-        rect(mx - 9 * MM, my, 18 * MM, 6.35 * MM, '#e3e7ea', '#8d969e', r=4)
-        text(mx, my + 3.2 * MM, 'antenna', 11, '#4b5158')
-    # The board itself (drawn after the antenna so the bottom view covers the module)
-    x0, y0 = BX, BY
-    add(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{BOARD_W * MM:.1f}" height="{BOARD_H * MM:.1f}" rx="8" '
-        f'fill="{"#1d4ed8" if not mirror else "#2563eb"}" stroke="#1e3a8a" stroke-width="2"'
-        + (f' stroke-dasharray="{dash}"' if dash else '') + ' fill-opacity="0.92"/>')
-    if not mirror:
-        rect(mx - 9 * MM, y0, 18 * MM, (25.5 - 6.35) * MM, '#c3c9cf', '#8d969e', r=3)
-        text(mx, y0 + 9 * MM, 'ESP32-C6', 15, '#1f2328', weight='800')
-        text(mx, y0 + 9 * MM + 20, 'WROOM-1', 11.5, '#4b5158')
-        # RGB LED (silkscreen "RGB@IO8"), RESET and BOOT buttons, from the dimension drawing
-        x, y = at(6.5, 33.7, False)
-        rect(x - 10, y - 10, 20, 20, '#f4f4f4', '#8d969e', r=3)
-        for dx, col in ((-4, '#d93025'), (0, '#2e9d4b'), (4, '#1a73e8')):
-            add(f'<circle cx="{x + dx:.1f}" cy="{y:.1f}" r="2.6" fill="{col}"/>')
-        text(x + 16, y - 7, 'RGB LED', 10.5, '#ffffff', anchor='start', weight='700')
-        text(x + 16, y + 8, 'GPIO8', 10, '#dbe6fe', anchor='start')
-        for xmm, lbl, sub in ((7.7, 'RESET', ''), (17.8, 'BOOT', 'GPIO9')):
-            x, y = at(xmm, 39.1, False)
-            rect(x - 16, y - 12, 32, 24, '#d8dde2', r=3)
-            add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7.5" fill="#f4f4f4" stroke="#8d969e"/>')
-            text(x, y - 22, lbl, 10.5, '#ffffff', weight='700')
-            if sub:
-                text(x, y + 22, sub, 10, '#dbe6fe')
-    else:
+    bw, bh = BOARD_W * MM, BOARD_H * MM
+    add(f'<rect x="{BX:.1f}" y="{BY:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="{1.0 * MM:.1f}" '
+        f'fill="{"#16181b" if not mirror else "#24272c"}" stroke="#000000" stroke-width="2"'
+        + (' stroke-dasharray="8 6"' if mirror else '') + '/>')
+    # Mounting holes, 1.77 mm in from each edge
+    for hx in (1.77, BOARD_W - 1.77):
+        for hy in (1.77, BOARD_H - 1.77):
+            x, y = at(hx, hy, mirror)
+            add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{1.1 * MM:.1f}" fill="#d9a400"/>')
+            add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{0.6 * MM:.1f}" fill="#ffffff"/>')
+    # USB-C, centred on the bottom edge and sticking out past it: one port, two COM ports (hub)
+    x, y = at(BOARD_W / 2, BOARD_H - 3.2, mirror)
+    rect(x - 4.5 * MM, y, 9 * MM, 4.3 * MM, '#9aa4ae', '#6b7178', r=6)
+    text(x, y + 4.3 * MM + 16, 'USB-C', 12, '#1f2328', weight='800')
+    mx, my = at(BOARD_W / 2, 0.6, mirror)
+    if mirror:
         lines = ['Seen from below,', 'flipped left-to-right:', 'J3 on the left,', 'J1 on the right.',
                  '', 'Pin 1 is still at', 'the antenna end.']
         for i, s_ in enumerate(lines):
-            text(BX + BOARD_W * MM / 2, BY + 13 * MM + i * 22, s_, 12.5, '#ffffff')
-    # Two USB-C ports at the bottom edge: UART bridge on the left, native USB on the right (top view)
-    for xa, xb, lbl in ((1.0, 10.1, 'UART'), (15.4, 24.4, 'USB')):
-        xl, y = at(xa, 45.0, mirror)
-        xr, _ = at(xb, 45.0, mirror)
-        left = min(xl, xr)
-        rect(left, y, abs(xr - xl), 7.4 * MM, '#9aa4ae', '#6b7178', r=6)
-        text(left + abs(xr - xl) / 2, y + 3.7 * MM, f'{lbl} (USB-C)', 11, '#1f2328', weight='800')
+            text(BX + bw / 2, BY + 13 * MM + i * 22, s_, 12.5, '#ffffff')
+    else:
+        # ESP32-C6-WROOM-1: 18 x 25.5 mm, antenna end at the top of the board
+        rect(mx - 9 * MM, my, 18 * MM, 25.5 * MM, '#2b2f36', '#4b5158', r=3)
+        rect(mx - 8 * MM, my + 6.3 * MM, 16 * MM, 18.6 * MM, '#c3c9cf', '#8d969e', r=3)
+        text(mx, my + 3.1 * MM, 'antenna: keep clear', 11, '#c3c9cf')
+        text(mx, my + 14 * MM, 'ESP32-C6', 15, '#1f2328', weight='800')
+        text(mx, my + 14 * MM + 20, 'WROOM-1', 11.5, '#4b5158')
+        # RGB LED (silkscreen "RGB IO8") and the power LED, either side of the USB-C
+        x, y = at(4.2, 52.1, False)
+        rect(x - 9, y - 9, 18, 18, '#f4f4f4', '#8d969e', r=3)
+        for dx, col in ((-4, '#d93025'), (0, '#2e9d4b'), (4, '#1a73e8')):
+            add(f'<circle cx="{x + dx:.1f}" cy="{y:.1f}" r="2.4" fill="{col}"/>')
+        text(x, y - 20, 'RGB · GPIO8', 10, '#ffffff', weight='700')
+        x, y = at(20.0, 52.4, False)
+        rect(x - 6, y - 4, 12, 8, '#d93025', r=2)
+        text(x + 2, y - 16, 'PWR', 10, '#ffffff', weight='700')
+        # RESET (J1 side) and BOOT (J3 side), beyond the last header pins
+        for xmm, lbl in ((2.6, 'RESET'), (BOARD_W - 2.6, 'BOOT · GPIO9')):
+            x, y = at(xmm, BOARD_H - 7.4, False)
+            rect(x - 14, y - 14, 28, 28, '#d8dde2', r=3)
+            add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="#1f2328"/>')
+            text(x + (20 if xmm < BOARD_W / 2 else -20), y, lbl, 10.5, '#ffffff',
+                 anchor='start' if xmm < BOARD_W / 2 else 'end', weight='700')
     # Header pins
     for col, (name, pins) in enumerate((('J1', J1), ('J3', J3))):
         for i in range(16):
@@ -200,7 +199,7 @@ NOTES = [
     'Every GPIO is 3.3 V only: never connect a 5 V signal (encoder, sensor, driver output) straight to a pin.',
     'Any free GPIO can be a PWM output (LEDC), I2C, SPI or UART pin: the GPIO matrix routes them.',
     'Strapping pins (GPIO4, 5, 8, 9, 15) are read at reset: keep parts that pull them high or low off them.',
-    'GPIO12 and GPIO13 are the native USB port; GPIO16 and GPIO17 go to the UART port. Leave them free.',
+    'GPIO12/13 (native USB) and GPIO16/17 (CH343 serial) both reach the one USB-C port through a hub. Leave them free.',
 ]
 
 def draw(view):
@@ -209,7 +208,7 @@ def draw(view):
     H = int(legend_y + 140 + len(NOTES) * 30 + 50)
     add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">')
     add(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
-    text(60, 62, 'ESP32-C6-DevKitC-1', 34, '#1f2328', anchor='start', weight='800')
+    text(60, 62, 'ESP32-C6-DEV-KIT-N8 / N16', 34, '#1f2328', anchor='start', weight='800')
     text(60, 98, f'Headers J1 and J3, {VIEWS[view]}', 16, '#4b5158', anchor='start')
     text(W - 60, 62, 'KA3KESH', 22, '#1e40af', anchor='end', weight='800')
     text(W - 60, 92, 'ka3kesh.birzeit.me/setup/pinout', 13, '#4b5158', anchor='end')
@@ -234,7 +233,7 @@ def draw(view):
         text(x + w + 14, y, lbl, 15, '#1f2328', anchor='start')
     for i, s in enumerate(NOTES):
         text(60, legend_y + 130 + i * 30, s, 14, '#1f2328', anchor='start')
-    text(60, H - 30, 'Source: Espressif ESP32-C6-DevKitC-1 v1.2 user guide (header tables) and dimension drawing. Board drawn to scale.', 12, '#6b7178', anchor='start', weight='500')
+    text(60, H - 30, 'Source: Espressif ESP32-C6-DevKitC-1 header tables (same pinout); Waveshare ESP32-C6-DEV-KIT-N8 wiki pinout and dimension drawing. To scale.', 12, '#6b7178', anchor='start', weight='500')
     add('</svg>')
     return '\n'.join(out)
 

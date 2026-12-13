@@ -17,7 +17,7 @@ export default {
   // Deep blue on white, a lighter blue that reads on the dark theme
   accent: { light: '#1e40af', dark: '#60a5fa' },
 
-  pinout: { boards: [{ key: 'esp32c6', label: 'ESP32-C6-DevKitC-1' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
+  pinout: { boards: [{ key: 'esp32c6', label: 'ESP32-C6-DEV-KIT-N8' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
 
   manual: null as string | null,
 
@@ -35,7 +35,8 @@ export default {
   ] as Link[],
 
   docs: [
-    { text: 'ESP32-C6-DevKitC-1 guide', link: 'https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html' },
+    { text: 'ESP32-C6-DEV-KIT-N8 wiki', link: 'https://www.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8' },
+    { text: 'Board schematic (PDF)', link: 'https://files.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8/ESP32-C6-DEV-KIT-N8-Schematic.pdf' },
     { text: 'ESP32-C6 datasheet (PDF)', link: 'https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf' },
   ] as Link[],
 }

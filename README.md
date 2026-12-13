@@ -9,7 +9,8 @@ with `part: "Day 1"` front matter; the site's wording ("Sessions", "Overview") i
 `.vitepress/lab.mts`, `.vitepress/config.mts` and `.vitepress/theme/index.ts`.
 
 The board pinout (`public/images/pinout/esp32c6-*.svg`) is drawn by `python3 scripts/draw-pinout.py`
-from Espressif's ESP32-C6-DevKitC-1 v1.2 header tables and dimension drawing.
+for Waveshare's ESP32-C6-DEV-KIT-N8 / N16 (DevKitC-1-compatible pinout) from Espressif's header tables
+and Waveshare's pinout image, schematic and dimension drawing.
 
 ## Write locally
 
