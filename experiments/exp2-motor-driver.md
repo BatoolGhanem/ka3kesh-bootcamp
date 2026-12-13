@@ -55,6 +55,8 @@ Mark the front of the robot with tape. Forward means the wheels roll the robot t
 
 ### Step 1: Wire the motors and the driver
 
+[![Wiring of both motors, the L298N and the ESP32 DevKit](/images/handbook/wiring-motors-l298n.webp)](/images/handbook/wiring-motors-l298n.webp){target="_blank"}
+
 | Part pin | Goes to |
 | --- | --- |
 | ENA | GPIO25 |
