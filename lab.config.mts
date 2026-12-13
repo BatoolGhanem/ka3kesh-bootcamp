@@ -14,8 +14,8 @@ export default {
 
   platform: 'ESP32-C6 · Arduino · Self-balancing robot',
 
-  // rgb(149, 238, 236) for the dark theme; the same hue, darkened, for text on white
-  accent: { light: '#0b7a77', dark: '#95eeec' },
+  // Deep blue on white, a lighter blue that reads on the dark theme
+  accent: { light: '#1e40af', dark: '#60a5fa' },
 
   pinout: { boards: [{ key: 'esp32c6', label: 'ESP32-C6-DevKitC-1' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
 

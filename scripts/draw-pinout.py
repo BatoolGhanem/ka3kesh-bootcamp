@@ -21,7 +21,7 @@ OUT_DIR = sys.argv[1] if len(sys.argv) > 1 else 'public/images/pinout'
 CAT = {  # category -> (fill, text colour)
     'gnd':   ('#1f2328', '#ffffff'),
     'pwr':   ('#c62828', '#ffffff'),
-    'free':  ('#0b7a77', '#ffffff'),
+    'free':  ('#1e40af', '#ffffff'),
     'board': ('#f08c00', '#ffffff'),
     'dbg':   ('#8d6e63', '#ffffff'),
     'nc':    ('#d0d5da', '#4b5158'),
@@ -128,7 +128,7 @@ def board(view):
     # The board itself (drawn after the antenna so the bottom view covers the module)
     x0, y0 = BX, BY
     add(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{BOARD_W * MM:.1f}" height="{BOARD_H * MM:.1f}" rx="8" '
-        f'fill="{"#1d3b57" if not mirror else "#2a4763"}" stroke="#0f2233" stroke-width="2"'
+        f'fill="{"#1d4ed8" if not mirror else "#2563eb"}" stroke="#1e3a8a" stroke-width="2"'
         + (f' stroke-dasharray="{dash}"' if dash else '') + ' fill-opacity="0.92"/>')
     if not mirror:
         rect(mx - 9 * MM, y0, 18 * MM, (25.5 - 6.35) * MM, '#c3c9cf', '#8d969e', r=3)
@@ -140,14 +140,14 @@ def board(view):
         for dx, col in ((-4, '#d93025'), (0, '#2e9d4b'), (4, '#1a73e8')):
             add(f'<circle cx="{x + dx:.1f}" cy="{y:.1f}" r="2.6" fill="{col}"/>')
         text(x + 16, y - 7, 'RGB LED', 10.5, '#ffffff', anchor='start', weight='700')
-        text(x + 16, y + 8, 'GPIO8', 10, '#b9c7d4', anchor='start')
+        text(x + 16, y + 8, 'GPIO8', 10, '#dbe6fe', anchor='start')
         for xmm, lbl, sub in ((7.7, 'RESET', ''), (17.8, 'BOOT', 'GPIO9')):
             x, y = at(xmm, 39.1, False)
             rect(x - 16, y - 12, 32, 24, '#d8dde2', r=3)
             add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7.5" fill="#f4f4f4" stroke="#8d969e"/>')
             text(x, y - 22, lbl, 10.5, '#ffffff', weight='700')
             if sub:
-                text(x, y + 22, sub, 10, '#b9c7d4')
+                text(x, y + 22, sub, 10, '#dbe6fe')
     else:
         lines = ['Seen from below,', 'flipped left-to-right:', 'J3 on the left,', 'J1 on the right.',
                  '', 'Pin 1 is still at', 'the antenna end.']
@@ -211,7 +211,7 @@ def draw(view):
     add(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
     text(60, 62, 'ESP32-C6-DevKitC-1', 34, '#1f2328', anchor='start', weight='800')
     text(60, 98, f'Headers J1 and J3, {VIEWS[view]}', 16, '#4b5158', anchor='start')
-    text(W - 60, 62, 'KA3KESH', 22, '#0b7a77', anchor='end', weight='800')
+    text(W - 60, 62, 'KA3KESH', 22, '#1e40af', anchor='end', weight='800')
     text(W - 60, 92, 'ka3kesh.birzeit.me/setup/pinout', 13, '#4b5158', anchor='end')
     board(view)
     labels(view)
