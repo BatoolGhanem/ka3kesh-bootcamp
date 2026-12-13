@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1466" width="1600" height="1466">
+<rect width="1600" height="1466" fill="#ffffff"/>
+<text x="60.0" y="62.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="34" font-weight="800" fill="#1f2328" text-anchor="start" dominant-baseline="central">ESP32-C6-DEV-KIT-N8 / N16</text>
+<text x="60.0" y="98.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" fill="#4b5158" text-anchor="start" dominant-baseline="central">Waveshare · Headers J1 and J3, top view (component side)</text>
+<text x="1540.0" y="62.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" fill="#1e40af" text-anchor="end" dominant-baseline="central">KA3KESH</text>
+<text x="1540.0" y="92.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#4b5158" text-anchor="end" dominant-baseline="central">ka3kesh.birzeit.me/setup/pinout</text>
+<rect x="600.3" y="170.0" width="399.4" height="866.1" rx="15.7" fill="#16181b" stroke="#000000" stroke-width="2"/>
+<circle cx="628.2" cy="197.9" r="17.3" fill="#d9a400"/>
+<circle cx="628.2" cy="197.9" r="9.5" fill="#ffffff"/>
+<circle cx="628.2" cy="1008.3" r="17.3" fill="#d9a400"/>
+<circle cx="628.2" cy="1008.3" r="9.5" fill="#ffffff"/>
+<circle cx="971.8" cy="197.9" r="17.3" fill="#d9a400"/>
+<circle cx="971.8" cy="197.9" r="9.5" fill="#ffffff"/>
+<circle cx="971.8" cy="1008.3" r="17.3" fill="#d9a400"/>
+<circle cx="971.8" cy="1008.3" r="9.5" fill="#ffffff"/>
+<rect x="729.1" y="985.7" width="141.7" height="67.7" rx="6" fill="#9aa4ae" stroke="#6b7178" stroke-width="1.5"/>
+<text x="800.0" y="1069.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800" fill="#1f2328" text-anchor="middle" dominant-baseline="central">USB-C</text>
+<rect x="658.3" y="179.4" width="283.5" height="401.6" rx="3" fill="#2b2f36" stroke="#4b5158" stroke-width="1.5"/>
+<rect x="674.0" y="283.4" width="252.0" height="286.6" rx="3" fill="#c3c9cf" stroke="#8d969e" stroke-width="1.5"/>
+<text x="800.0" y="231.4" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#c3c9cf" text-anchor="middle" dominant-baseline="central">antenna: keep clear</text>
+<text x="800.0" y="423.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="800" fill="#1f2328" text-anchor="middle" dominant-baseline="central">ESP32-C6</text>
+<text x="800.0" y="443.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#4b5158" text-anchor="middle" dominant-baseline="central">WROOM-1</text>
+<rect x="657.5" y="981.5" width="18.0" height="18.0" rx="3" fill="#f4f4f4" stroke="#8d969e" stroke-width="1.5"/>
+<circle cx="662.5" cy="990.5" r="2.4" fill="#d93025"/>
+<circle cx="666.5" cy="990.5" r="2.4" fill="#2e9d4b"/>
+<circle cx="670.5" cy="990.5" r="2.4" fill="#1a73e8"/>
+<text x="666.5" y="970.5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">RGB · GPIO8</text>
+<rect x="909.3" y="991.2" width="12.0" height="8.0" rx="2" fill="#d93025"/>
+<text x="915.3" y="979.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">PWR</text>
+<rect x="627.3" y="905.6" width="28.0" height="28.0" rx="3" fill="#d8dde2"/>
+<circle cx="641.3" cy="919.6" r="8" fill="#1f2328"/>
+<text x="661.3" y="919.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="start" dominant-baseline="central">RESET</text>
+<rect x="944.7" y="905.6" width="28.0" height="28.0" rx="3" fill="#d8dde2"/>
+<circle cx="958.7" cy="919.6" r="8" fill="#1f2328"/>
+<text x="938.7" y="919.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="end" dominant-baseline="central">BOOT · GPIO9</text>
+<rect x="612.0" y="239.2" width="16.0" height="16.0" rx="0" fill="#d9a400"/>
+<text x="620.0" y="247.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="620.0" cy="287.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="287.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">2</text>
+<circle cx="620.0" cy="327.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">3</text>
+<circle cx="620.0" cy="367.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">4</text>
+<circle cx="620.0" cy="407.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="407.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="620.0" cy="447.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="447.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">6</text>
+<circle cx="620.0" cy="487.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="487.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">7</text>
+<circle cx="620.0" cy="527.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="527.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">8</text>
+<circle cx="620.0" cy="567.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="567.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">9</text>
+<circle cx="620.0" cy="607.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="607.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">10</text>
+<circle cx="620.0" cy="647.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="647.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">11</text>
+<circle cx="620.0" cy="687.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="687.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">12</text>
+<circle cx="620.0" cy="727.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="727.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">13</text>
+<circle cx="620.0" cy="767.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="767.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">14</text>
+<circle cx="620.0" cy="807.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="807.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">15</text>
+<circle cx="620.0" cy="847.2" r="8" fill="#d9a400"/>
+<text x="620.0" y="847.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">16</text>
+<text x="620.0" y="213.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="800" fill="#1f2328" text-anchor="middle" dominant-baseline="central">J1</text>
+<rect x="972.0" y="239.2" width="16.0" height="16.0" rx="0" fill="#d9a400"/>
+<text x="980.0" y="247.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="980.0" cy="287.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="287.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">2</text>
+<circle cx="980.0" cy="327.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">3</text>
+<circle cx="980.0" cy="367.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">4</text>
+<circle cx="980.0" cy="407.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="407.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="980.0" cy="447.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="447.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">6</text>
+<circle cx="980.0" cy="487.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="487.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">7</text>
+<circle cx="980.0" cy="527.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="527.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">8</text>
+<circle cx="980.0" cy="567.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="567.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">9</text>
+<circle cx="980.0" cy="607.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="607.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">10</text>
+<circle cx="980.0" cy="647.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="647.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">11</text>
+<circle cx="980.0" cy="687.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="687.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">12</text>
+<circle cx="980.0" cy="727.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="727.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">13</text>
+<circle cx="980.0" cy="767.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="767.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">14</text>
+<circle cx="980.0" cy="807.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="807.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">15</text>
+<circle cx="980.0" cy="847.2" r="8" fill="#d9a400"/>
+<text x="980.0" y="847.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="800" fill="#2b2f36" text-anchor="middle" dominant-baseline="central">16</text>
+<text x="980.0" y="213.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="800" fill="#1f2328" text-anchor="middle" dominant-baseline="central">J3</text>
+<line x1="611.0" y1="247.2" x2="582.3" y2="247.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="235.2" width="76.0" height="24.0" rx="12" fill="#c62828"/>
+<text x="544.3" y="247.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3V3</text>
+<line x1="611.0" y1="287.2" x2="582.3" y2="287.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="275.2" width="76.0" height="24.0" rx="12" fill="#8d6e63"/>
+<text x="544.3" y="287.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">RST</text>
+<rect x="372.3" y="277.2" width="126.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="435.3" y="287.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">EN: low = reset</text>
+<line x1="611.0" y1="327.2" x2="582.3" y2="327.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="315.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO4</text>
+<rect x="424.3" y="317.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH4</text>
+<rect x="336.3" y="317.2" width="82.0" height="20.0" rx="4" fill="#fde2e1" stroke="#c62828" stroke-width="1.5"/>
+<text x="377.3" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8e1b1b" text-anchor="middle" dominant-baseline="central">strapping</text>
+<line x1="611.0" y1="367.2" x2="582.3" y2="367.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="355.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO5</text>
+<rect x="424.3" y="357.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH5</text>
+<rect x="336.3" y="357.2" width="82.0" height="20.0" rx="4" fill="#fde2e1" stroke="#c62828" stroke-width="1.5"/>
+<text x="377.3" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8e1b1b" text-anchor="middle" dominant-baseline="central">strapping</text>
+<line x1="611.0" y1="407.2" x2="582.3" y2="407.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="395.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="407.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO6</text>
+<rect x="424.3" y="397.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="407.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH6</text>
+<line x1="611.0" y1="447.2" x2="582.3" y2="447.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="435.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="447.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO7</text>
+<line x1="611.0" y1="487.2" x2="582.3" y2="487.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="475.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="487.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO0</text>
+<rect x="424.3" y="477.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="487.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH0</text>
+<line x1="611.0" y1="527.2" x2="582.3" y2="527.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="515.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="527.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO1</text>
+<rect x="424.3" y="517.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="527.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH1</text>
+<line x1="611.0" y1="567.2" x2="582.3" y2="567.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="555.2" width="76.0" height="24.0" rx="12" fill="#f08c00"/>
+<text x="544.3" y="567.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO8</text>
+<rect x="431.3" y="557.2" width="67.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="464.8" y="567.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">RGB LED</text>
+<rect x="343.3" y="557.2" width="82.0" height="20.0" rx="4" fill="#fde2e1" stroke="#c62828" stroke-width="1.5"/>
+<text x="384.3" y="567.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8e1b1b" text-anchor="middle" dominant-baseline="central">strapping</text>
+<line x1="611.0" y1="607.2" x2="582.3" y2="607.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="595.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="607.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO10</text>
+<line x1="611.0" y1="647.2" x2="582.3" y2="647.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="635.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="647.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO11</text>
+<line x1="611.0" y1="687.2" x2="582.3" y2="687.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="675.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="687.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO2</text>
+<rect x="424.3" y="677.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="687.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH2</text>
+<line x1="611.0" y1="727.2" x2="582.3" y2="727.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="715.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="544.3" y="727.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO3</text>
+<rect x="424.3" y="717.2" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="461.3" y="727.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH3</text>
+<line x1="611.0" y1="767.2" x2="582.3" y2="767.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="755.2" width="76.0" height="24.0" rx="12" fill="#c62828"/>
+<text x="544.3" y="767.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">5V</text>
+<line x1="611.0" y1="807.2" x2="582.3" y2="807.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="795.2" width="76.0" height="24.0" rx="12" fill="#1f2328"/>
+<text x="544.3" y="807.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GND</text>
+<line x1="611.0" y1="847.2" x2="582.3" y2="847.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="506.3" y="835.2" width="76.0" height="24.0" rx="12" fill="#d0d5da"/>
+<text x="544.3" y="847.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#4b5158" text-anchor="middle" dominant-baseline="central">NC</text>
+<line x1="989.0" y1="247.2" x2="1017.7" y2="247.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="235.2" width="76.0" height="24.0" rx="12" fill="#1f2328"/>
+<text x="1055.7" y="247.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GND</text>
+<line x1="989.0" y1="287.2" x2="1017.7" y2="287.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="275.2" width="76.0" height="24.0" rx="12" fill="#f08c00"/>
+<text x="1055.7" y="287.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO16</text>
+<rect x="1101.7" y="277.2" width="118.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="1160.7" y="287.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">U0TXD (Serial)</text>
+<line x1="989.0" y1="327.2" x2="1017.7" y2="327.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="315.2" width="76.0" height="24.0" rx="12" fill="#f08c00"/>
+<text x="1055.7" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO17</text>
+<rect x="1101.7" y="317.2" width="118.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="1160.7" y="327.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">U0RXD (Serial)</text>
+<line x1="989.0" y1="367.2" x2="1017.7" y2="367.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="355.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO15</text>
+<rect x="1101.7" y="357.2" width="82.0" height="20.0" rx="4" fill="#fde2e1" stroke="#c62828" stroke-width="1.5"/>
+<text x="1142.7" y="367.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8e1b1b" text-anchor="middle" dominant-baseline="central">strapping</text>
+<line x1="989.0" y1="407.2" x2="1017.7" y2="407.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="395.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="407.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO23</text>
+<line x1="989.0" y1="447.2" x2="1017.7" y2="447.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="435.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="447.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO22</text>
+<line x1="989.0" y1="487.2" x2="1017.7" y2="487.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="475.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="487.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO21</text>
+<line x1="989.0" y1="527.2" x2="1017.7" y2="527.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="515.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="527.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO20</text>
+<line x1="989.0" y1="567.2" x2="1017.7" y2="567.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="555.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="567.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO19</text>
+<line x1="989.0" y1="607.2" x2="1017.7" y2="607.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="595.2" width="76.0" height="24.0" rx="12" fill="#1e40af"/>
+<text x="1055.7" y="607.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO18</text>
+<line x1="989.0" y1="647.2" x2="1017.7" y2="647.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="635.2" width="76.0" height="24.0" rx="12" fill="#f08c00"/>
+<text x="1055.7" y="647.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO9</text>
+<rect x="1101.7" y="637.2" width="96.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="1149.7" y="647.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">BOOT button</text>
+<rect x="1203.7" y="637.2" width="82.0" height="20.0" rx="4" fill="#fde2e1" stroke="#c62828" stroke-width="1.5"/>
+<text x="1244.7" y="647.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8e1b1b" text-anchor="middle" dominant-baseline="central">strapping</text>
+<line x1="989.0" y1="687.2" x2="1017.7" y2="687.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="675.2" width="76.0" height="24.0" rx="12" fill="#1f2328"/>
+<text x="1055.7" y="687.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GND</text>
+<line x1="989.0" y1="727.2" x2="1017.7" y2="727.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="715.2" width="76.0" height="24.0" rx="12" fill="#f08c00"/>
+<text x="1055.7" y="727.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO13</text>
+<rect x="1101.7" y="717.2" width="60.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="1131.7" y="727.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">USB D+</text>
+<line x1="989.0" y1="767.2" x2="1017.7" y2="767.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="755.2" width="76.0" height="24.0" rx="12" fill="#f08c00"/>
+<text x="1055.7" y="767.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GPIO12</text>
+<rect x="1101.7" y="757.2" width="60.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="1131.7" y="767.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">USB D-</text>
+<line x1="989.0" y1="807.2" x2="1017.7" y2="807.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="795.2" width="76.0" height="24.0" rx="12" fill="#1f2328"/>
+<text x="1055.7" y="807.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">GND</text>
+<line x1="989.0" y1="847.2" x2="1017.7" y2="847.2" stroke="#8d969e" stroke-width="1.5"/>
+<rect x="1017.7" y="835.2" width="76.0" height="24.0" rx="12" fill="#d0d5da"/>
+<text x="1055.7" y="847.2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#4b5158" text-anchor="middle" dominant-baseline="central">NC</text>
+<rect x="0" y="1116.1" width="1600" height="349.9" fill="#f3f5f7"/>
+<rect x="60.0" y="1145.1" width="46.0" height="22.0" rx="11" fill="#1f2328"/>
+<text x="122.0" y="1156.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Ground</text>
+<rect x="60.0" y="1183.1" width="46.0" height="22.0" rx="11" fill="#c62828"/>
+<text x="122.0" y="1194.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Power</text>
+<rect x="60.0" y="1221.1" width="46.0" height="22.0" rx="11" fill="#1e40af"/>
+<text x="122.0" y="1232.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Free GPIO</text>
+<rect x="420.0" y="1145.1" width="46.0" height="22.0" rx="11" fill="#f08c00"/>
+<text x="482.0" y="1156.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">GPIO wired on the board</text>
+<rect x="420.0" y="1183.1" width="46.0" height="22.0" rx="11" fill="#8d6e63"/>
+<text x="482.0" y="1194.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Reset</text>
+<rect x="420.0" y="1221.1" width="46.0" height="22.0" rx="11" fill="#d0d5da"/>
+<text x="482.0" y="1232.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Not connected</text>
+<rect x="820.0" y="1146.1" width="96.0" height="20.0" rx="4" fill="#fff1db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="868.0" y="1156.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8a4f00" text-anchor="middle" dominant-baseline="central">BOOT button</text>
+<text x="930.0" y="1156.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">What the board wires to it</text>
+<rect x="820.0" y="1184.1" width="74.0" height="20.0" rx="4" fill="#fde9a8" stroke="#d9a400" stroke-width="1.5"/>
+<text x="857.0" y="1194.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#6b5100" text-anchor="middle" dominant-baseline="central">ADC1_CH0</text>
+<text x="908.0" y="1194.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Analog input</text>
+<rect x="820.0" y="1222.1" width="82.0" height="20.0" rx="4" fill="#fde2e1" stroke="#c62828" stroke-width="1.5"/>
+<text x="861.0" y="1232.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#8e1b1b" text-anchor="middle" dominant-baseline="central">strapping</text>
+<text x="916.0" y="1232.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Take care: read at reset, or input only</text>
+<text x="60.0" y="1286.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Every GPIO is 3.3 V only: never connect a 5 V signal (encoder, sensor, driver output) straight to a pin.</text>
+<text x="60.0" y="1316.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Any free GPIO can be a PWM output (LEDC), I2C, SPI or UART pin: the GPIO matrix routes them.</text>
+<text x="60.0" y="1346.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Strapping pins (GPIO4, 5, 8, 9, 15) are read at reset: keep parts that pull them high or low off them.</text>
+<text x="60.0" y="1376.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">GPIO12/13 (native USB) and GPIO16/17 (CH343 serial) both reach the one USB-C port through a hub. Leave them free.</text>
+<text x="60.0" y="1436.0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#6b7178" text-anchor="start" dominant-baseline="central">Pins: Espressif ESP32-C6-DevKitC-1 header tables (same pinout). Board: Waveshare ESP32-C6-DEV-KIT-N8 wiki dimension drawing and schematic. To scale.</text>
+</svg>

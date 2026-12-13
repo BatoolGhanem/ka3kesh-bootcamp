@@ -12,18 +12,18 @@ export default {
   host: 'ka3kesh.birzeit.me',
   repo: 'mabushelbaia/ka3kesh-bootcamp',
 
-  platform: 'ESP32-C6 · Arduino · Self-balancing robot',
+  platform: 'ESP32 · Arduino · Self-balancing robot',
 
   // Deep blue on white, a lighter blue that reads on the dark theme
   accent: { light: '#1e40af', dark: '#60a5fa' },
 
-  pinout: { boards: [{ key: 'esp32c6', label: 'ESP32-C6-DEV-KIT-N8' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
+  pinout: { boards: [{ key: 'waveshare-c6', label: 'Waveshare C6' }, { key: 'devkitc1', label: 'DevKitC-1 (C6)' }, { key: 'devkitv1', label: 'DevKit V1' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
 
   manual: null as string | null,
 
   analytics: 'G-K834Q72PP9',
 
-  tagline: 'Two days, one robot: wire an ESP32-C6 to motors, encoders and a gyro, then close the loop with PID until it stands on two wheels.',
+  tagline: 'Two days, one robot: wire an ESP32 to motors, encoders and a gyro, then close the loop with PID until it stands on two wheels.',
   topics: 'Day 1: ESP32, motors and driver, encoders, gyro. Day 2: PID and balancing.',
 
   // Sessions that aren't written yet, listed (dimmed, without a link) in the Overview
@@ -35,8 +35,9 @@ export default {
   ] as Link[],
 
   docs: [
-    { text: 'ESP32-C6-DEV-KIT-N8 wiki', link: 'https://www.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8' },
-    { text: 'Board schematic (PDF)', link: 'https://files.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8/ESP32-C6-DEV-KIT-N8-Schematic.pdf' },
+    { text: 'Waveshare ESP32-C6-DEV-KIT-N8 wiki', link: 'https://www.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8' },
+    { text: 'ESP32-C6-DevKitC-1 user guide', link: 'https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html' },
     { text: 'ESP32-C6 datasheet (PDF)', link: 'https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf' },
+    { text: 'ESP32 datasheet (PDF)', link: 'https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf' },
   ] as Link[],
 }

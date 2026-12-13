@@ -1,16 +1,16 @@
 # Ka3kesh ESP32 Balance Bot Bootcamp
 
-A two-day bootcamp by Ka3kesh (Birzeit University): build a self-balancing robot on an ESP32-C6.
-Day 1 covers the ESP32-C6, the motors and driver, the encoders and the gyro; Day 2 covers PID.
+A two-day bootcamp by Ka3kesh (Birzeit University): build a self-balancing robot on an ESP32.
+Day 1 covers the ESP32, the motors and driver, the encoders and the gyro; Day 2 covers PID.
 Live at [ka3kesh.birzeit.me](https://ka3kesh.birzeit.me). Not an official lab course.
 
-Built from the ECE-Birzeit lab template: sessions are `experiments/expN-name.md`, grouped by day
+Built from the ECE lab template: sessions are `experiments/expN-name.md`, grouped by day
 with `part: "Day 1"` front matter; the site's wording ("Sessions", "Overview") is set in
 `.vitepress/lab.mts`, `.vitepress/config.mts` and `.vitepress/theme/index.ts`.
 
-The board pinout (`public/images/pinout/esp32c6-*.svg`) is drawn by `python3 scripts/draw-pinout.py`
-for Waveshare's ESP32-C6-DEV-KIT-N8 / N16 (DevKitC-1-compatible pinout) from Espressif's header tables
-and Waveshare's pinout image, schematic and dimension drawing.
+Three boards are supported: Waveshare ESP32-C6-DEV-KIT-N8 / N16, Espressif ESP32-C6-DevKitC-1 (same
+pinout) and the 30-pin ESP32 DevKit V1. `python3 scripts/draw-pinout.py` draws each one's pinout
+(`public/images/pinout/<board>-top.svg` and `-bottom.svg`); its docstring lists the sources.
 
 ## Write locally
 

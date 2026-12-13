@@ -2,7 +2,7 @@
 title: "Arduino IDE and the ESP32 Core"
 short: "Arduino IDE"
 order: 0
-description: "Install the Arduino IDE and Espressif's ESP32 core, pick the ESP32-C6 board and its port, and flash a first sketch that blinks the on-board RGB LED."
+description: "Install the Arduino IDE and Espressif's ESP32 core, pick your board and its port, and flash a first sketch that blinks the on-board LED."
 ---
 
 # Arduino IDE and the ESP32 Core
@@ -28,37 +28,47 @@ The IDE knows nothing about the ESP32 until you install Espressif's core.
 4. Search for **esp32** and install **esp32 by Espressif Systems**, the latest 3.x version. It is several hundred megabytes; let it finish.
 
 ::: tip Not "Arduino ESP32 Boards"
-The Boards Manager also lists *Arduino ESP32 Boards* by Arduino. That one is for Arduino's own Nano ESP32 and has no ESP32-C6. Install the one **by Espressif Systems**.
+The Boards Manager also lists *Arduino ESP32 Boards* by Arduino. That one is only for Arduino's own boards, such as the Nano ESP32. Install the one **by Espressif Systems**.
 :::
 
 ## 3. Connect the board
 
-Plug the board into your computer with a USB-C **data** cable. The red **PWR** LED lights up.
+Plug the board in with a **data** cable: many USB cables only carry power. What shows up depends on the board ([which one is mine?](./pinout)):
 
-The board has one USB-C port but two chips behind it, joined by a small hub, so your computer sees **two** serial ports:
-
-| Port | What it is | Use it for |
+| Board | Plug into | The port to pick |
 | --- | --- | --- |
-| **CH343** (Windows: *USB-Enhanced-SERIAL CH343*; macOS: `/dev/cu.wchusbserial…`) | The USB-to-serial bridge on GPIO16/17 | Uploading and the Serial Monitor. **Pick this one.** |
-| **USB JTAG/serial debug unit** (macOS: `/dev/cu.usbmodem…`) | The ESP32-C6's own USB on GPIO12/13 | Debugging; not needed in the bootcamp |
+| **Waveshare ESP32-C6-DEV-KIT** | Its one USB-C port. A hub on the board makes **two** serial ports appear. | The **CH343** one (Windows: *USB-Enhanced-SERIAL CH343*; macOS: `/dev/cu.wchusbserial…`). The other, *USB JTAG/serial debug unit*, is for debugging. |
+| **ESP32-C6-DevKitC-1** | The USB-C port marked **UART** (on the left with the antenna up). | The one port that appears (macOS: `/dev/cu.usbserial…` or similar). |
+| **ESP32 DevKit V1** | Its micro-USB port. | The one port that appears: *Silicon Labs CP210x* or *USB-SERIAL CH340*, depending on the clone. |
 
-If no CH343 port appears, try another cable first: many USB-C cables only carry power. Then install the CH343 driver from the *Resources* section of [Waveshare's wiki](https://www.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8) and plug the board in again.
+If no port appears, try another cable first. Still nothing? Read the name on the small chip next to the USB port, install its driver, and plug the board in again:
+
+- **CH343, CH340 or CH9102** (WCH chips): the driver is linked in the *Resources* section of [Waveshare's wiki](https://www.waveshare.com/wiki/ESP32-C6-DEV-KIT-N8).
+- **CP2102 or CP2102N** (Silicon Labs): the [CP210x driver](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers).
 
 ## 4. Pick the board and port
 
-1. **Tools → Board → esp32 → ESP32C6 Dev Module**. Typing `c6` in the board search finds it fast.
-2. **Tools → Port →** the CH343 port from step 3.
-3. Leave the other **Tools** settings at their defaults. *USB CDC On Boot* stays **Disabled**, so `Serial` goes to the CH343 port.
+1. **Tools → Board → esp32 →**
+   - **ESP32C6 Dev Module** for either C6 board (type `c6` in the board search),
+   - **ESP32 Dev Module** for the DevKit V1.
+2. **Tools → Port →** the port from step 3.
+3. Leave the other **Tools** settings at their defaults. On the C6 boards, *USB CDC On Boot* stays **Disabled**, so `Serial` goes to the port you picked.
 
 ## 5. Flash a first sketch
 
-Create a new sketch, replace its contents with this, and click **Upload** (the right-arrow button).
+Create a new sketch, replace its contents with the one for your board, and click **Upload** (the right-arrow button).
 
-<<< @/snippets/setup/first-sketch.ino{cpp}
+::: code-group
 
-The first compile is slow; later ones are quicker. When the IDE prints *Hard resetting via RTS pin...*, the upload is done: the on-board LED cycles red, green, blue.
+<<< @/snippets/setup/first-sketch-c6.ino{cpp} [ESP32-C6 boards]
 
-Open **Tools → Serial Monitor**, set the speed at the bottom right to **115200 baud**, and you should see `tick` twice a second. Press the board's **RESET** button to see the first line again.
+<<< @/snippets/setup/first-sketch-v1.ino{cpp} [DevKit V1]
+
+:::
+
+The first compile is slow; later ones are quicker. When the IDE prints *Hard resetting via RTS pin...*, the upload is done: the C6 boards' LED cycles red, green, blue; the DevKit V1's blue LED blinks.
+
+Open **Tools → Serial Monitor**, set the speed at the bottom right to **115200 baud**, and you should see `tick` once per cycle. Press the board's **RESET** (or **EN**) button to see the first line again.
 
 That's the whole toolchain. Bring this laptop, the cable and the board to Day 1.
 
@@ -66,9 +76,10 @@ That's the whole toolchain. Bring this laptop, the cable and the board to Day 1.
 | Symptom | Cause and fix |
 | --- | --- |
 | No port appears | Charge-only cable, or no CH343 driver. Try another cable, then install the driver (step 3). |
-| *Failed to connect to ESP32-C6* | The board didn't enter download mode. Hold **BOOT**, press and release **RESET**, release **BOOT**, then upload again. |
+| Stuck on *Connecting...*, then *Failed to connect* | The board didn't enter download mode. Hold **BOOT** while the IDE says *Connecting...*, release it when the upload starts. Common on DevKit V1 clones. |
 | *ESP32C6 Dev Module* is not in the list | The core isn't installed, or you installed *Arduino ESP32 Boards*. Redo step 2. |
+| *A fatal error occurred: This chip is ESP32, not ESP32-C6* (or the reverse) | The board picked in step 4 doesn't match your board. |
 | `'rgbLedWrite' was not declared in this scope` | An old ESP32 core. Update *esp32 by Espressif Systems* in the Boards Manager. |
-| Upload works but the Serial Monitor is empty or garbled | Wrong port (pick the CH343 one) or wrong speed (115200). |
+| Upload works but the Serial Monitor is empty or garbled | Wrong port (on the Waveshare board, pick the CH343 one) or wrong speed (115200). |
 | A Windows username with non-English characters breaks the compile | Known Arduino issue with the sketch path; save sketches in a folder like `C:\arduino`. |
 :::
