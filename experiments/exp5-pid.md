@@ -89,9 +89,9 @@ The robot code listens on Serial for one-line commands; the [dashboard](./exp6-t
 ### Step 3: Start the robot
 
 1. Hold it still while it powers on: the gyro calibrates for 1 s.
-2. Open the dashboard, hold the robot balanced, and press **Set upright = 0**.
+2. Open the dashboard, hold the robot balanced, and press **Set upright = 0** while motors are stopped.
 3. Press **START motors**. The **space bar** sends a software stop; keep a physical motor power disconnect accessible.
-4. If it falls past 35°, the motors cut out. Stand it up by hand and it restarts.
+4. If it falls past 35°, the motors cut out. Stand it up by hand and press START again; it does not restart automatically.
 
 ## Task
 
