@@ -41,6 +41,8 @@ angle = 0.98 * (angle + rate * dt) + 0.02 * accAngle;
 
 ### Step 1: Wire and mount the MPU6050
 
+[![Wiring of the MPU6050, encoders, L298N and ESP32 DevKit](/images/handbook/wiring-gyro-l298n.webp)](/images/handbook/wiring-gyro-l298n.webp){target="_blank"}
+
 | Part pin | Goes to |
 | --- | --- |
 | VCC | + rail (3V3) |
