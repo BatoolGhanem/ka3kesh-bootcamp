@@ -64,7 +64,8 @@ export default withPwa(defineConfig({
   markdown: { math: true },
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: `${base}icons/favicon-32x32.png` }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '96x96', href: `${base}icons/favicon-96x96.png` }],
     ['link', { rel: 'apple-touch-icon', href: `${base}apple-touch-icon.png` }],
     ['meta', { name: 'theme-color', content: L }],
     ['meta', { property: 'og:type', content: 'website' }],
@@ -100,7 +101,7 @@ export default withPwa(defineConfig({
   },
 
   themeConfig: {
-    logo: '/favicon.svg',
+    logo: { src: '/logo.webp', width: 29, height: 24, alt: '' },
     siteTitle: `${short} Bootcamp`,
     // For the theme: the lab code, the experiments still to come (the Lab Overview lists them),
     // the manual, for the "Lab manual (PDF)" button on experiment pages, and the pinout boards, if any
@@ -140,7 +141,6 @@ export default withPwa(defineConfig({
         { src: `${base}icons/pwa-192x192.png`, sizes: '192x192', type: 'image/png' },
         { src: `${base}icons/pwa-512x512.png`, sizes: '512x512', type: 'image/png' },
         { src: `${base}icons/maskable-512x512.png`, sizes: '512x512', type: 'image/png', purpose: 'maskable' },
-        { src: `${base}favicon.svg`, sizes: 'any', type: 'image/svg+xml' },
       ],
     },
     workbox: {

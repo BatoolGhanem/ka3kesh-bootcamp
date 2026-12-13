@@ -29,7 +29,7 @@
   background: #fff;
   margin: 0 auto;
 }
-/* Home hero image: the course icon (favicon.svg), tilted, floating gently.
+/* Home hero image: the Ka3kesh logo, floating gently.
    No glow behind it. */
 .VPHero .image-bg {
   display: none;
@@ -37,7 +37,7 @@
 .VPHero .image-src {
   max-width: 10rem;
   max-height: 10rem;
-  transform: translate(-50%, -50%) rotate(-10deg);
+  transform: translate(-50%, -50%);
   filter: drop-shadow(0 20px 32px rgba(0, 0, 0, 0.3));
   animation: hero-float 6s ease-in-out infinite;
 }

@@ -8,7 +8,7 @@ hero:
   text: $name
   tagline: $tagline
   image:
-    src: /favicon.svg
+    src: /logo.webp
     alt: $code
   actions:
     - theme: brand

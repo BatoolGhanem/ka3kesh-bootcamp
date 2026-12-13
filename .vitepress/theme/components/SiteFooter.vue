@@ -25,7 +25,7 @@ const href = (h: string) => (h.startsWith('/') ? withBase(h) : h)
   <footer v-if="show" class="site-footer">
     <div class="sf-inner">
       <div class="sf-brand">
-        <img :src="withBase('/favicon.svg')" alt="" width="40" height="40" />
+        <img :src="withBase('/logo.webp')" alt="" width="48" height="40" />
         <div>
           <p class="sf-course">{{ code }} <span>{{ name }}</span></p>
           <p class="sf-dept">Ka3kesh Community<br />Birzeit University</p>
