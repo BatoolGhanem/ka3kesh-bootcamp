@@ -17,7 +17,7 @@ export default {
   // Deep blue on white, a lighter blue that reads on the dark theme
   accent: { light: '#1e40af', dark: '#60a5fa' },
 
-  pinout: { boards: [{ key: 'waveshare-c6', label: 'Waveshare C6' }, { key: 'devkitc1', label: 'DevKitC-1 (C6)' }, { key: 'devkitv1', label: 'DevKit V1' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
+  pinout: { boards: [{ key: 'devkitv1', label: 'DevKit V1' }, { key: 'waveshare-c6', label: 'Waveshare C6' }, { key: 'devkitc1', label: 'DevKitC-1 (C6)' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
 
   manual: null as string | null,
 
