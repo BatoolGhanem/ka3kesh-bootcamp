@@ -55,8 +55,6 @@ Mark the front of the robot with tape. Forward means the wheels roll the robot t
 
 ### Step 1: Wire the motors and the driver
 
-[Open the motor circuit in Cirkit Designer](https://app.cirkitdesigner.com/project/def3b8bd-bdc8-4902-8876-cdc66dd41b67){target="_blank"}
-
 | Part pin | Goes to |
 | --- | --- |
 | ENA | GPIO25 |
