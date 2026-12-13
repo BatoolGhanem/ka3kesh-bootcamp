@@ -14,8 +14,8 @@ export default {
 
   platform: 'ESP32 · Arduino · Self-balancing robot',
 
-  // Deep blue on white, a lighter blue that reads on the dark theme
-  accent: { light: '#1e40af', dark: '#60a5fa' },
+  // The logo's colours: its deep teal on white, its cyan on the dark theme
+  accent: { light: '#06717d', dark: '#83e9e6' },
 
   pinout: { boards: [{ key: 'devkits3', label: 'ESP32-S3 (kit)' }, { key: 'devkitv1', label: 'DevKit V1' }, { key: 'waveshare-c6', label: 'Waveshare C6' }, { key: 'devkitc1', label: 'DevKitC-1 (C6)' }], width: 1600 } as null | { boards: { key: string; label: string }[]; width: number },
 

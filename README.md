@@ -34,7 +34,7 @@ These keep every lab site the same, so students know their way around any of the
 | `setup/index.md` | The Setup Guide: which tool each experiment needs. |
 | `setup/<tool>.md` | One page per tool or project type. `order:` in its front matter sets its place in the sidebar. |
 | `snippets/` | Code included into pages with `<<< @/snippets/...`, so each listing is one file to fix. |
-| `public/` | Images (`/screenshots/...`), the site logo (`logo.webp`), and your own `og.png` if you don't want the generated one. |
+| `public/` | Images (`/screenshots/...`), and your own `og.png` if you don't want the generated one. |
 
 Front matter on an experiment page:
 
@@ -70,7 +70,7 @@ and **Task**. `experiments/exp1-example.md` shows each part:
 | `.vitepress/config.mts` | The site config, built from `lab.config.mts`; no need to edit |
 | `.vitepress/lab.mts` | Builds the sidebar from the pages; can also keep old addresses working after a page moves |
 | `.vitepress/og.mts` | Draws the link-preview banners at build time |
-| `scripts/brand.mts` | Draws the favicon and app icons from `brand/ka3kesh-logo.svg`, and `og.png`, before each build, only when they're missing |
+| `scripts/brand.mts` | Draws the favicon and app icons from `brand/ka3kesh-logo.svg` (plus `public/logo.svg`), and `og.png`, before each build, only when they're missing |
 | `.vitepress/theme/` | Theme tweaks, offline support, "continue where you left off", the navigator table |
 
 `lab.mts`, `og.mts` and the theme are shared with the other lab sites; improve them here and copy

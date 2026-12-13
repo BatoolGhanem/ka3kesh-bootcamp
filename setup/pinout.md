@@ -17,7 +17,7 @@ Every GPIO is 3.3 V. A 5 V signal on a pin, such as an encoder powered from 5 V,
 
 ## ESP32-S3-DevKitC-1
 
-Two 22-pin headers, **J1** on the left and **J3** on the right with the antenna at the top; pin 1 of both is at the antenna end. A bare number on the silkscreen, like `4`, means GPIO4. The blue tags are the robot's wiring.
+Two 22-pin headers, **J1** on the left and **J3** on the right with the antenna at the top; pin 1 of both is at the antenna end. A bare number on the silkscreen, like `4`, means GPIO4. The teal tags are the robot's wiring.
 
 [![ESP32-S3-DevKitC-1 pinout with the robot's wiring, top view](/images/pinout/devkits3-top.svg)](/images/pinout/devkits3-top.svg){target="_blank"}
 

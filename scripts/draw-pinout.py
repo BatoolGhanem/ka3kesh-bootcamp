@@ -25,7 +25,7 @@ import sys
 from html import escape
 
 OUT_DIR = sys.argv[1] if len(sys.argv) > 1 else 'public/images/pinout'
-ACCENT = '#1e40af'
+ACCENT = '#06717d'
 
 CAT = {  # category -> (fill, text colour)
     'gnd':   ('#1f2328', '#ffffff'),
@@ -39,7 +39,7 @@ TAG = {  # tag kind -> (fill, stroke, text)
     'use':  ('#fff1db', '#f08c00', '#8a4f00'),
     'adc':  ('#fde9a8', '#d9a400', '#6b5100'),
     'warn': ('#fde2e1', '#c62828', '#8e1b1b'),
-    'bot':  ('#dbe7ff', ACCENT, '#16307f'),
+    'bot':  ('#d9f7f6', ACCENT, '#0b3a44'),
 }
 
 def pin(name, cat, *tags):
@@ -235,7 +235,7 @@ BOARDS = {
         left=S3_J1, right=S3_J3, names=('J1', 'J3'), parts=parts_devkits3, top_pad=6.35,
         notes=[
             'Every GPIO is 3.3 V only: never connect a 5 V signal (encoder, sensor, driver output) straight to a pin.',
-            'Blue tags are the robot\'s wiring. The battery feeds only the DRV8833 (VM); the board runs from the UART port.',
+            'Teal tags are the robot\'s wiring. The battery feeds only the DRV8833 (VM); the board runs from the UART port.',
             'Strapping pins (GPIO0, 3, 45, 46) are read at reset. GPIO19/20 are the USB port, GPIO43/44 the UART port.',
             'GPIO35, 36 and 37 belong to the PSRAM on N8R8 and N16R8 boards. The RGB LED is GPIO48 on v1.0, GPIO38 on v1.1.',
         ],

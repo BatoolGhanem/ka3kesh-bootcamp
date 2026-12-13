@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Ka3kesh, proposal B: the robot reduced to a chip. A microcontroller package whose pins are the
+       robot's ears and antennas; its face is the K3 monogram (K for Ka3kesh, 3 in orange), with the
+       + and − of the original as two status pads. Built for small sizes: it still reads at 16 px.
+       Same palette as the robot: ink #0b3a44, cyan #83e9e6, light cyan #c4f6f4, teal #0a97a1,
+       orange #fb9403, light orange #fdd957. -->
+
+  <!-- sticker outline: invisible on white, keeps the dark lines readable on a dark background -->
+  <g fill="#f4f8f8" stroke="#f4f8f8" stroke-width="30" stroke-linejoin="round">
+    <rect x="166" y="30" width="36" height="76" rx="10"/><rect x="238" y="16" width="36" height="90" rx="10"/>
+    <rect x="310" y="30" width="36" height="76" rx="10"/><rect x="30" y="196" width="76" height="36" rx="10"/>
+    <rect x="30" y="280" width="76" height="36" rx="10"/><rect x="406" y="196" width="76" height="36" rx="10"/>
+    <rect x="406" y="280" width="76" height="36" rx="10"/><rect x="190" y="406" width="36" height="76" rx="10"/>
+    <rect x="286" y="406" width="36" height="76" rx="10"/><rect x="88" y="88" width="336" height="336" rx="72"/>
+  </g>
+
+  <!-- pins: three antennas on top, two ears on each side, two legs below -->
+  <g fill="#0a97a1" stroke="#0b3a44" stroke-width="12" stroke-linejoin="round">
+    <rect x="166" y="30" width="36" height="76" rx="10"/>
+    <rect x="238" y="16" width="36" height="90" rx="10"/>
+    <rect x="310" y="30" width="36" height="76" rx="10"/>
+    <rect x="30" y="196" width="76" height="36" rx="10"/>
+    <rect x="30" y="280" width="76" height="36" rx="10"/>
+    <rect x="406" y="196" width="76" height="36" rx="10"/>
+    <rect x="406" y="280" width="76" height="36" rx="10"/>
+    <rect x="190" y="406" width="36" height="76" rx="10"/>
+    <rect x="286" y="406" width="36" height="76" rx="10"/>
+  </g>
+  <g fill="#c4f6f4">
+    <circle cx="256" cy="34" r="9"/>
+  </g>
+
+  <!-- package -->
+  <rect x="88" y="88" width="336" height="336" rx="72" fill="#83e9e6" stroke="#0b3a44" stroke-width="16"/>
+  <path d="M136 120H330" stroke="#c4f6f4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M120 146V300" stroke="#c4f6f4" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- K3 monogram: ink outline under a teal K and an orange 3 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#0b3a44" stroke-width="60">
+      <path d="M160 160V320M238 160L168 240L238 320"/>
+      <path d="M298 166H352L320 222C356 222 364 248 364 268C364 302 338 324 298 318"/>
+    </g>
+    <path d="M160 160V320M238 160L168 240L238 320" stroke="#0a97a1" stroke-width="34"/>
+    <path d="M298 166H352L320 222C356 222 364 248 364 268C364 302 338 324 298 318" stroke="#fb9403" stroke-width="34"/>
+    <path d="M300 166H336" stroke="#fdd957" stroke-width="8"/>
+  </g>
+
+  <!-- + and − status pads -->
+  <g fill="#0b3a44">
+    <path d="M170 362H184V376H198V390H184V404H170V390H156V376H170Z"/>
+    <rect x="320" y="376" width="34" height="14" rx="3"/>
+  </g>
+</svg>

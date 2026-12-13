@@ -20,23 +20,24 @@ function write(rel: string, data: string | Buffer) {
   wrote.push(rel)
 }
 
-// Ka3kesh's logo (brand/ka3kesh-logo.svg, 1020 x 850) is the source of every icon. It is 440 KB of
-// paths, too heavy to load on every page, so the site uses PNGs rendered from it. The nav bar, home page
-// and footer use public/logo.webp: this logo at 480 px wide (rsvg-convert -w 480, then cwebp -q 90).
+// Ka3kesh's logo, brand/ka3kesh-logo.svg (the redrawn robot; the traced original is beside it), is the
+// source of every icon. It is small enough to serve as is: public/logo.svg is a copy, for the nav bar,
+// home page, footer and favicon.
 const logo = readFileSync(fileURLToPath(new URL('../brand/ka3kesh-logo.svg', import.meta.url)), 'utf8')
-const inner = logo.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<metadata[\s\S]*?<\/metadata>/g, '')
-const LW = 1020, LH = 850
+const inner = logo.replace(/<!--[\s\S]*?-->/g, '').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '')
+const [MX, MY, LW, LH] = logo.match(/viewBox="([^"]+)"/)![1].split(/\s+/).map(Number)
 // The logo centred on a square: `pad` is the margin as a fraction of the side; `bg` fills it, or none
 const square = (pad: number, bg?: string) => {
   const side = LW, s = 1 - 2 * pad
   const x = pad * side, y = (side - LH * s) / 2
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${side} ${side}">`
     + (bg ? `<rect width="${side}" height="${side}" fill="${bg}"/>` : '')
-    + `<g transform="translate(${x} ${y}) scale(${s})">${inner}</g></svg>`
+    + `<g transform="translate(${x - MX * s} ${y - MY * s}) scale(${s})">${inner}</g></svg>`
 }
 
 const { Resvg } = await import('@resvg/resvg-js')
 const png = (svg: string, size: number) => new Resvg(svg, { fitTo: { mode: 'width', value: size } }).render().asPng()
+write('logo.svg', logo)
 write('icons/favicon-32x32.png', png(square(0), 32))
 write('icons/favicon-96x96.png', png(square(0), 96))
 write('icons/pwa-192x192.png', png(square(0.04), 192))
