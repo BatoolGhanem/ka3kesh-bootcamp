@@ -61,7 +61,7 @@ volatile long encL = 0, encR = 0;
 float angle = 0, gyroBias = 0, integ = 0;
 float P = 0, I = 0, D = 0, out = 0;
 bool fallen = true;
-long posHome = 0;                // encoder position where balancing started
+float posHome = 0;                // encoder position where balancing started
 float pos = 0, speedF = 0;       // position (counts) and speed (counts/s)
 float lean = 0;                  // target shift from the outer loop (deg)
 
@@ -126,8 +126,8 @@ void handleCommand(String c) {
   else if (c.startsWith("ki ")) { Ki = c.substring(3).toFloat(); integ = 0; }
   else if (c.startsWith("kd ")) Kd = c.substring(3).toFloat();
   else if (c.startsWith("sp ")) setpoint = c.substring(3).toFloat();
-  else if (c.startsWith("en ")) { enabled = c.substring(3).toInt() == 1; integ = 0; resetHome(); }
-  else if (c == "zero") setpoint = angle;
+  else if (c.startsWith("en ")) { enabled = c.substring(3).toInt() == 1 && fabs(angle - setpoint) < 3; integ = 0; resetHome(); if (!enabled) drive(0); }
+  else if (c == "zero" && !enabled) setpoint = angle;
   else if (c.startsWith("kv ")) Kv = c.substring(3).toFloat();
   else if (c.startsWith("kx ")) Kx = c.substring(3).toFloat();
   else if (c.startsWith("mv ")) { moveSpeed = c.substring(3).toFloat(); if (moveSpeed == 0) resetHome(); }
@@ -209,7 +209,7 @@ void loop() {
   // 3) INNER LOOP: angle PID, target = setpoint - lean
   float target = setpoint - lean;
   float err = angle - target;            // + = falling forward
-  if (fabs(angle - setpoint) > FALL_ANGLE) fallen = true;
+  if (fabs(angle - setpoint) > FALL_ANGLE) { fallen = true; enabled = false; }
   if (fallen && fabs(angle - setpoint) < 3) { fallen = false; resetHome(); integ = 0; }
 
   if (enabled && !fallen) {
